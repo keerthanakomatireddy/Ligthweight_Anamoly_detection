@@ -21,7 +21,7 @@ This project detects anomalies in wearable health data using a lightweight autoe
 ## Technologies Used
 - Python
 - Pandas
-- NumPy
+- NumPy 
 - Scikit-Learn
 - TensorFlow / Keras
 - Plotly
